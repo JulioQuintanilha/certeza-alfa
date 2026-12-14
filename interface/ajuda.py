@@ -1,0 +1,56 @@
+"""Textos dos ícones "?": uma frase simples para cada número técnico."""
+
+AJUDA = {
+    # Contagens por pergunta
+    "DT": "Quantas pessoas marcaram 'discordo totalmente' (1).",
+    "D": "Quantas pessoas marcaram 'discordo' (2).",
+    "I": "Quantas pessoas marcaram 'indiferente' (3), a opção do meio (ex.: 'nem concordo nem discordo').",
+    "C": "Quantas pessoas marcaram 'concordo' (4).",
+    "CT": "Quantas pessoas marcaram 'concordo totalmente' (5).",
+    "QT": "Quantas pessoas responderam a esta pergunta (respostas em branco não entram).",
+    "Mediana": "A resposta do meio: metade das pessoas marcou esta opção ou uma abaixo dela.",
+    "Dp": "Quantas pessoas discordaram da frase, contando metade das que ficaram no meio.",
+    "Cp": "Quantas pessoas concordaram com a frase, contando metade das que ficaram no meio.",
+    "GCp": "Grau de concordância com a frase, de 0 (todos discordam) a 100 (todos concordam).",
+    "Interpretação GCp": "O grau de concordância da frase em palavras, segundo Davis (1976).",
+    # Lógica paraconsistente
+    "μ1 (crença)": "Parte das respostas que concorda (de 0 a 1).",
+    "μ2 (descrença)": "Parte das respostas que discorda (de 0 a 1).",
+    "G1 (certeza)": "Grau de certeza: vai de −1 (todos discordam) a +1 (todos concordam).",
+    "G2 (contradição)": "Grau de contradição: perto de 0 indica respostas coerentes entre si.",
+    "G1n": "Grau de certeza na escala de 0 a 1; acima de 0,5 predomina a concordância.",
+    "G2n": "Grau de contradição na escala de 0 a 1; perto de 0,5 indica dados consistentes.",
+    "Df": "Total de respostas discordantes do fator, contando metade das respostas do meio.",
+    "Cf": "Total de respostas concordantes do fator, contando metade das respostas do meio.",
+    "nf": "Total de respostas somando todas as perguntas do fator.",
+    "GCf": "Grau de concordância com o fator inteiro, de 0 a 100.",
+    "Interpretação GCf": "O grau de concordância do fator em palavras, segundo Davis (1976).",
+    "Interpretação G1n": "O grau de certeza do fator em palavras, segundo o artigo.",
+    "Letra na rede": "Letra que representa o fator na combinação dos fatores.",
+    "Rede": "Como os fatores foram combinados: AND exige todos, OR basta um.",
+    "μ1R": "Concordância do grupo depois de combinar os fatores.",
+    "μ2R": "Discordância do grupo depois de combinar os fatores.",
+    "Aderência": "O quanto o grupo concorda com as frases, segundo o artigo.",
+    "Qualidade dos dados": "Se as respostas são coerentes, conflitantes ou incompletas, segundo o artigo.",
+    # Alfa de Cronbach
+    "n (completos)": "Quantas pessoas responderam a todas as perguntas do fator.",
+    "Itens": "Quantas perguntas o fator tem.",
+    "α de Cronbach": "Mostra se as perguntas do fator medem a mesma coisa; quanto mais perto de 1, melhor.",
+    "IC95% inf": "Menor valor provável do alfa, com 95% de confiança.",
+    "IC95% sup": "Maior valor provável do alfa, com 95% de confiança.",
+    "α padronizado": "Alfa calculado a partir das correlações entre as perguntas.",
+    "Interpretação": "O alfa em palavras, segundo George e Mallery (2003).",
+    "Avisos": "Cuidados para interpretar este resultado.",
+    "Média": "Média das respostas de 1 a 5 a esta pergunta.",
+    "DP": "Desvio-padrão: o quanto as respostas variam em torno da média.",
+    "Correlação item-total corrigida": "O quanto a pergunta anda junto com as outras do fator; abaixo de 0,30 ela destoa.",
+    "α se item excluído": "Como ficaria o alfa do fator sem esta pergunta.",
+    "Sinal": "Alerta sobre esta pergunta no cálculo do alfa.",
+    "α do fator": "Alfa de Cronbach do fator ao qual a pergunta pertence.",
+    "Excluir aumenta α?": "'sim' quando tirar esta pergunta deixaria o fator mais consistente.",
+    "Leitura": "Concordância da frase nos termos do artigo (Quadro 1) e se ela é coerente com o fator.",
+}
+
+for _r, _nome in [("DT", "discordo totalmente"), ("D", "discordo"), ("I", "indiferente"),
+                  ("C", "concordo"), ("CT", "concordo totalmente")]:
+    AJUDA[f"{_r} (%)"] = f"Percentual de quem respondeu e marcou '{_nome}'."

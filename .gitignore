@@ -1,0 +1,21 @@
+# Gerados pelo build.bat (PyInstaller)
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais e arquivos locais
+.venv/
+venv/
+*.log
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Instalador gerado pelo build.bat (vai na Release do GitHub, nao no repositorio)
+instalador/

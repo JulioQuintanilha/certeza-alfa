@@ -1,0 +1,7 @@
+# O build.bat precisa de fim de linha do Windows (CRLF) para rodar no cmd
+*.bat text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+# O notebook é só referência dos testes: não conta como linguagem do projeto no GitHub
+*.ipynb linguist-documentation
+*.iss text eol=crlf
