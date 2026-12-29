@@ -10,6 +10,7 @@
 ![Windows](https://img.shields.io/badge/plataforma-Windows-2563eb)
 ![Offline](https://img.shields.io/badge/funciona-100%25%20offline-15803d)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-b45309)](LICENSE)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25765320-2563eb)](https://doi.org/10.5281/zenodo.25765320)
 
 ### [⬇ Baixar para Windows](https://github.com/JulioQuintanilha/certeza-alfa/releases/latest)
 
@@ -57,7 +58,7 @@ Foi feito para pesquisadores e estudantes de Direito e de ciências humanas que 
 
 ## Como citar
 
-> QUINTANILHA NETO, Júlio César Maldonado; WATANABE, Carolina Yukari Veludo. **Certeza & Alfa**: software livre para análise de escalas Likert por lógica paraconsistente e alfa de Cronbach. Versão 1.0.0. Porto Velho: Universidade Federal de Rondônia, 2026. Disponível em: https://github.com/JulioQuintanilha/certeza-alfa.
+> QUINTANILHA NETO, Júlio César Maldonado; WATANABE, Carolina Yukari Veludo. **Certeza & Alfa**: software livre para análise de escalas Likert por lógica paraconsistente e alfa de Cronbach. Versão 1.0.0. Porto Velho: Universidade Federal de Rondônia, 2026. DOI: [10.5281/zenodo.25765320](https://doi.org/10.5281/zenodo.25765320). Disponível em: https://github.com/JulioQuintanilha/certeza-alfa.
 
 ---
 
