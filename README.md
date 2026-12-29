@@ -1,45 +1,81 @@
+<div align="center">
+
+<img src="docs/logo.png" width="110" alt="Ícone do Certeza & Alfa">
+
 # Certeza & Alfa
 
-Programa para Windows que analisa questionários com **escala Likert de 5 pontos** por dois métodos:
+**Analise questionários Likert por lógica paraconsistente e alfa de Cronbach, sem programar.**
 
-1. **Grau de certeza pela lógica paraconsistente**, pelo método de Sanches, Meireles e De Sordi (2011);
-2. **Alfa de Cronbach**, a consistência interna de cada fator.
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-2563eb)
+![Windows](https://img.shields.io/badge/plataforma-Windows-2563eb)
+![Offline](https://img.shields.io/badge/funciona-100%25%20offline-15803d)
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-b45309)](LICENSE)
 
-Foi feito para pesquisadores e estudantes de Direito e de ciências humanas, inclusive quem nunca usou o Excel. A pessoa abre a planilha do Google Forms, responde a poucas perguntas na tela e recebe os resultados prontos, com frases simples, o gráfico QUPC e as tabelas.
+### [⬇ Baixar para Windows](https://github.com/JulioQuintanilha/certeza-alfa/releases/latest)
 
-> **Privacidade:** tudo roda no próprio computador. O programa não envia nada para a internet e não usa nenhum serviço externo.
+Grátis e de código aberto. Não precisa instalar o Python nem ter senha de administrador.
 
-> **Para experimentar:** a pasta `exemplos/` tem duas planilhas com respostas **fictícias**:
->
-> | Arquivo | Respostas escritas como | Conteúdo |
-> |---|---|---|
-> | `planilha_ficticia_ensino_remoto.xlsx` | texto ("Concordo", "Concordo totalmente"…), com a coluna E em números | 60 respostas de estudantes e professores; fatores D:H, I:L, M:Q e R:U; pergunta invertida na coluna O |
-> | `planilha_ficticia_juizado_numeros.xlsx` | números (1 a 5) | 140 respostas sobre o Juizado Especial Cível (parte autora, parte ré e advogados); fatores D:H, I:L e M:Q; perguntas invertidas nas colunas G e K |
+<img src="recursos/manual/resultados.png" width="80%" alt="Tela de resultados, com o resumo de cada grupo em frases simples">
 
-<p align="center">
-  <img src="recursos/manual/inicio.png" width="49%" alt="Minhas análises">
-  <img src="recursos/manual/resultados.png" width="49%" alt="Resumo dos resultados">
-</p>
+</div>
+
+## O que ele faz
+
+Você abre a planilha de respostas (a que o Google Forms exporta, por exemplo), segue seis etapas na tela e recebe os resultados prontos. O programa responde a duas perguntas:
+
+| Pergunta | Método | O que você recebe |
+|---|---|---|
+| **As pessoas concordam com as afirmações?** | Grau de certeza, pela lógica paraconsistente (Sanches, Meireles e De Sordi, 2011) | Grau de certeza e de contradição de cada grupo e fator, com o gráfico QUPC |
+| **As perguntas de um fator medem a mesma coisa?** | Alfa de Cronbach | Alfa por fator, com intervalo de confiança, e o efeito de retirar cada pergunta |
+
+Foi feito para pesquisadores e estudantes de Direito e de ciências humanas que usam questionários com **escala Likert de 5 pontos**.
+
+- **Frases simples antes dos números.** O resumo diz o que os resultados significam, e cada número técnico tem um **?** que o explica.
+- **Privacidade.** Tudo roda no seu computador. As respostas dos participantes não são enviadas para a internet.
+- **Resultados para levar.** Relatório em Excel e gráfico em imagem.
+- **Cálculos conferidos.** Os testes automáticos comparam o programa com o exemplo resolvido do artigo e com o notebook que deu origem a ele.
+
+## Veja por dentro
+
+| Monte os fatores marcando as perguntas | Veja cada fator no gráfico QUPC |
+|:---:|:---:|
+| <img src="recursos/manual/fatores.png" alt="Etapa de fatores"> | <img src="recursos/manual/grafico.png" alt="Gráfico QUPC de dois grupos"> |
+| **Separe os respondentes em grupos** | **Guarde todas as suas análises** |
+| <img src="recursos/manual/grupos.png" alt="Etapa de grupos"> | <img src="recursos/manual/inicio.png" alt="Tela Minhas análises"> |
+
+## Comece em 3 passos
+
+1. **[Baixe o instalador](https://github.com/JulioQuintanilha/certeza-alfa/releases/latest)** (`Instalar_CertezaAlfa_1.0.0.exe`) e siga as telas.
+2. **Abra uma planilha.** Para experimentar, use uma destas, com respostas **fictícias**:
+
+   | Planilha | Conteúdo | Fatores (colunas) | Invertidas |
+   |---|---|---|---|
+   | [Ensino remoto](exemplos/planilha_ficticia_ensino_remoto.xlsx) | 60 respostas de estudantes e professores | D:H, I:L, M:Q e R:U | O |
+   | [Juizado Especial Cível](exemplos/planilha_ficticia_juizado_numeros.xlsx) | 140 respostas de autores, réus e advogados | D:H, I:L e M:Q | G e K |
+
+3. **Siga as etapas** até os resultados. Se tiver dúvida, veja o [manual com imagens (PDF)](recursos/manual/manual.pdf).
+
+## Como citar
+
+> QUINTANILHA NETO, Júlio César Maldonado; WATANABE, Carolina Yukari Veludo. **Certeza & Alfa**: software livre para análise de escalas Likert por lógica paraconsistente e alfa de Cronbach. Versão 1.0.0. Porto Velho: Universidade Federal de Rondônia, 2026. Disponível em: https://github.com/JulioQuintanilha/certeza-alfa.
 
 ---
 
-## Sumário
+## Documentação completa
 
 - [Para quem só vai usar o programa](#para-quem-só-vai-usar-o-programa)
 - [Onde ficam os dados](#onde-ficam-os-dados)
+- [Método e referências](#método-e-referências)
+- [Problemas comuns](#problemas-comuns)
 - [Como gerar o programa (.exe) e o instalador](#como-gerar-o-programa-exe-e-o-instalador)
 - [Como distribuir](#como-distribuir)
 - [Para quem vai mexer no código](#para-quem-vai-mexer-no-código)
-- [Método e referências](#método-e-referências)
-- [Problemas comuns](#problemas-comuns)
 - [Licença e autoria](#licença-e-autoria)
-
----
 
 ## Para quem só vai usar o programa
 
-1. Clique duas vezes no instalador **`Instalar_CertezaAlfa_1.0.0.exe`** que você recebeu e siga as telas (Avançar → Instalar). Não precisa de senha de administrador.
-   *Recebeu um `CertezaAlfa.zip` em vez do instalador? Clique com o botão direito nele, escolha **Extrair tudo** e abra o `CertezaAlfa.exe` de dentro da pasta.*
+1. Baixe o **`Instalar_CertezaAlfa_1.0.0.exe`** na [página de downloads](https://github.com/JulioQuintanilha/certeza-alfa/releases/latest), clique duas vezes nele e siga as telas (Avançar → Instalar). Não precisa de senha de administrador.
+   *Recebeu de alguém um `CertezaAlfa.zip` em vez do instalador? Clique com o botão direito nele, escolha **Extrair tudo** e abra o `CertezaAlfa.exe` de dentro da pasta.*
 2. Abra o **Certeza & Alfa** pelo menu Iniciar ou pelo atalho da área de trabalho.
 3. Na primeira vez, o Windows pode mostrar o aviso *"O Windows protegeu o computador"*. Clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o programa é novo e não tem uma assinatura digital paga, não porque tem algum problema.
 4. Siga as telas. Em **Minhas análises**, o botão **Como usar** (embaixo, ao lado de **Abrir a pasta das análises**) abre o manual completo, com imagens, que também pode ser salvo em PDF.
@@ -83,6 +119,32 @@ Foi feito para pesquisadores e estudantes de Direito e de ciências humanas, inc
 - **Ética em pesquisa / LGPD:** as cópias das planilhas ficam numa pasta visível de propósito. Quando a pesquisa terminar, apague as análises pelo botão **Apagar** em *Minhas análises* e **esvazie a Lixeira**, ou apague a pasta `Documentos\Certeza & Alfa`. Apagar uma análise não mexe na planilha original nem nos relatórios que você baixou.
 - **Apagar vai para a Lixeira:** se apagar uma análise por engano, recupere-a pela Lixeira do Windows.
 - **Arquivos `.certeza` levam as respostas:** uma análise baixada contém a cópia da planilha com as respostas dos participantes. Envie só para quem pode ver esses dados.
+
+## Método e referências
+
+**Grau de certeza (lógica paraconsistente).** Para cada fator, μ1 é a proporção de respostas concordantes e μ2 a de discordantes, e as respostas neutras contam metade para cada lado. Os fatores são combinados por uma rede de conectivos OR (maior valor) e AND (menor valor). Daí saem o grau de certeza G1 = μ1 − μ2 e o grau de contradição G2 = μ1 + μ2 − 1, normalizados por (valor + 1) / 2 e interpretados pelo Quadro 2 do artigo.
+
+**Alfa de Cronbach.** Calculado por fator, com intervalo de confiança de 95% (Feldt), alfa padronizado, correlação item-total corrigida e alfa se o item for excluído. A interpretação segue George e Mallery (2003). Com menos de 30 respostas, o programa avisa que o alfa fica instável.
+
+- SANCHES, C.; MEIRELES, M.; DE SORDI, J. O. Análise qualitativa por meio da lógica paraconsistente: método de interpretação e síntese de informação obtida por escalas Likert. In: III Encontro de Ensino e Pesquisa em Administração e Contabilidade (EnEPQ), João Pessoa, 2011.
+- DA COSTA, N. C.; ABE, J. M.; MUROLO, A. C.; SILVA FILHO, J. I.; LEITE, C. F. S. *Lógica paraconsistente anotada*. São Paulo: Atlas, 1999.
+- DAVIS, J. *Levantamento de dados em sociologia*. Rio de Janeiro: Zahar, 1976.
+- MACNAUGHTON, R. T. Numbers, scales and qualitative research. *Lancet*, n. 347, p. 1099-1100, 1996.
+- WILDER Jr., J. W. *New concepts in technical trading systems*. Nova York: Trend Research, 1981.
+- CRONBACH, L. J. Coefficient alpha and the internal structure of tests. *Psychometrika*, v. 16, n. 3, p. 297-334, 1951.
+- FELDT, L. S. The approximate sampling distribution of Kuder-Richardson reliability coefficient twenty. *Psychometrika*, v. 30, n. 3, p. 357-370, 1965.
+- GEORGE, D.; MALLERY, P. *SPSS for Windows step by step: a simple guide and reference*. 4. ed. Boston: Allyn & Bacon, 2003.
+
+## Problemas comuns
+
+| Problema | O que fazer |
+|---|---|
+| "O Windows protegeu o computador" | **Mais informações → Executar assim mesmo**. Veja o passo 3 em [Para quem só vai usar](#para-quem-só-vai-usar-o-programa). |
+| O antivírus bloqueou o programa | Isso acontece com programas novos sem assinatura digital. Libere a pasta `CertezaAlfa` no antivírus ou peça ajuda ao suporte de TI. |
+| O programa demora a abrir na primeira vez | É normal: na primeira vez o Windows prepara as fontes do gráfico. Das próximas vezes abre mais rápido. |
+| `build.bat`: "O Python nao foi encontrado" | Instale o Python marcando **"Add python.exe to PATH"** e abra o `build.bat` de novo. |
+| `build.bat` falhou no PyInstaller | Se a mensagem falar da versão do Python, instale o **Python 3.13**, que é bem testado com o PyInstaller, e rode o `build.bat` de novo. |
+| Apareceu "Algo inesperado aconteceu" | O programa continua aberto. Envie o arquivo `%LOCALAPPDATA%\CertezaAlfa\registro_de_erros.log` para quem cuida do programa. Para achá-lo, cole esse endereço na barra do Explorador. |
 
 ## Como gerar o programa (.exe) e o instalador
 
@@ -129,7 +191,7 @@ python -m unittest discover -s testes -v
 
 Os testes conferem:
 - o exemplo resolvido do artigo (G1 = 0,2117; G2 = −0,0617; G1n = 0,6059; G2n = 0,4692) e a Tabela 1 do artigo inteira;
-- todas as tabelas do programa contra o **notebook original** (`testes/dados/notebook_original.ipynb`) na planilha de exemplo, com diferença máxima de 0,0001. As respostas dessa planilha são **fictícias**: têm a mesma estrutura de um questionário real, mas nenhum dado de pessoas reais;
+- todas as tabelas do programa contra o **notebook original** (`testes/dados/notebook_original.ipynb`, com nomes de grupos e fatores genéricos) na planilha de exemplo, com diferença máxima de 0,0001. As respostas dessa planilha são **fictícias**: têm a mesma estrutura de um questionário real, mas nenhum dado de pessoas reais;
 - planilhas com problema (células vazias, texto inesperado, coluna errada, arquivo corrompido), que precisam virar uma mensagem clara e nunca um erro técnico;
 - a interface inteira, percorrida como um usuário faria;
 - o design: contraste das cores nos dois temas (WCAG 2.2), foco do teclado visível em todo tipo de botão, ordem do Tab e clique no texto das perguntas.
@@ -167,32 +229,6 @@ instalador.iss      receita do instalador (Inno Setup)
 ```
 
 Os cálculos foram extraídos do notebook `grau_certeza_e_alfa.ipynb` **sem alteração** de fórmulas, regras de agregação ou faixas de interpretação. O código é comentado em português.
-
-## Método e referências
-
-**Grau de certeza (lógica paraconsistente).** Para cada fator, μ1 é a proporção de respostas concordantes e μ2 a de discordantes, e as respostas neutras contam metade para cada lado. Os fatores são combinados por uma rede de conectivos OR (maior valor) e AND (menor valor). Daí saem o grau de certeza G1 = μ1 − μ2 e o grau de contradição G2 = μ1 + μ2 − 1, normalizados por (valor + 1) / 2 e interpretados pelo Quadro 2 do artigo.
-
-**Alfa de Cronbach.** Calculado por fator, com intervalo de confiança de 95% (Feldt), alfa padronizado, correlação item-total corrigida e alfa se o item for excluído. A interpretação segue George e Mallery (2003). Com menos de 30 respostas, o programa avisa que o alfa fica instável.
-
-- SANCHES, C.; MEIRELES, M.; DE SORDI, J. O. Análise qualitativa por meio da lógica paraconsistente: método de interpretação e síntese de informação obtida por escalas Likert. In: III Encontro de Ensino e Pesquisa em Administração e Contabilidade (EnEPQ), João Pessoa, 2011.
-- DA COSTA, N. C.; ABE, J. M.; MUROLO, A. C.; SILVA FILHO, J. I.; LEITE, C. F. S. *Lógica paraconsistente anotada*. São Paulo: Atlas, 1999.
-- DAVIS, J. *Levantamento de dados em sociologia*. Rio de Janeiro: Zahar, 1976.
-- MACNAUGHTON, R. T. Numbers, scales and qualitative research. *Lancet*, n. 347, p. 1099-1100, 1996.
-- WILDER Jr., J. W. *New concepts in technical trading systems*. Nova York: Trend Research, 1981.
-- CRONBACH, L. J. Coefficient alpha and the internal structure of tests. *Psychometrika*, v. 16, n. 3, p. 297-334, 1951.
-- FELDT, L. S. The approximate sampling distribution of Kuder-Richardson reliability coefficient twenty. *Psychometrika*, v. 30, n. 3, p. 357-370, 1965.
-- GEORGE, D.; MALLERY, P. *SPSS for Windows step by step: a simple guide and reference*. 4. ed. Boston: Allyn & Bacon, 2003.
-
-## Problemas comuns
-
-| Problema | O que fazer |
-|---|---|
-| "O Windows protegeu o computador" | **Mais informações → Executar assim mesmo**. Veja o passo 3 em [Para quem só vai usar](#para-quem-só-vai-usar-o-programa). |
-| O antivírus bloqueou o programa | Isso acontece com programas novos sem assinatura digital. Libere a pasta `CertezaAlfa` no antivírus ou peça ajuda ao suporte de TI. |
-| O programa demora a abrir na primeira vez | É normal: na primeira vez o Windows prepara as fontes do gráfico. Das próximas vezes abre mais rápido. |
-| `build.bat`: "O Python nao foi encontrado" | Instale o Python marcando **"Add python.exe to PATH"** e abra o `build.bat` de novo. |
-| `build.bat` falhou no PyInstaller | Se a mensagem falar da versão do Python, instale o **Python 3.13**, que é bem testado com o PyInstaller, e rode o `build.bat` de novo. |
-| Apareceu "Algo inesperado aconteceu" | O programa continua aberto. Envie o arquivo `%LOCALAPPDATA%\CertezaAlfa\registro_de_erros.log` para quem cuida do programa. Para achá-lo, cole esse endereço na barra do Explorador. |
 
 ## Licença e autoria
 

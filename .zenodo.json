@@ -1,0 +1,28 @@
+{
+    "title": "Certeza & Alfa: software livre para análise de escalas Likert por lógica paraconsistente e alfa de Cronbach",
+    "description": "<p>Programa para Windows que analisa questionários com escala Likert de 5 pontos por dois métodos: grau de certeza pela lógica paraconsistente (Sanches, Meireles e De Sordi, 2011) e alfa de Cronbach. Foi feito para pesquisadores e estudantes de Direito e de ciências humanas, inclusive quem não programa: a pessoa abre a planilha de respostas, segue as etapas na tela e recebe os resultados em frases simples, gráfico e tabelas. Tudo roda no próprio computador, sem enviar dados para a internet.</p><p>O instalador para Windows está na página de Releases do repositório no GitHub.</p>",
+    "creators": [
+        {
+            "name": "Quintanilha Neto, Júlio César Maldonado",
+            "affiliation": "Universidade Federal de Rondônia (UNIR)",
+            "orcid": "0009-0005-9526-7537"
+        },
+        {
+            "name": "Watanabe, Carolina Yukari Veludo",
+            "affiliation": "Universidade Federal de Rondônia (UNIR)",
+            "orcid": "0000-0002-6237-2323"
+        }
+    ],
+    "upload_type": "software",
+    "access_right": "open",
+    "license": "gpl-3.0-only",
+    "language": "por",
+    "keywords": [
+        "lógica paraconsistente",
+        "grau de certeza",
+        "alfa de Cronbach",
+        "escala Likert",
+        "questionário",
+        "software livre"
+    ]
+}
